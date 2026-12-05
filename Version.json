@@ -1,9 +1,9 @@
 {
-  "versionCode": 2403,
-  "versionName": "2.4.0.3",
+  "versionCode": 2500,
+  "versionName": "2.5.0.0",
   "url": "https://github.com/Jimex/DictTango-Android",
-  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.4.0.3.apk",
-  "enDesc": "- Spell check supports Hunspell dictionaries (.aff + .dic) for about 100 languages, alongside SymSpell word lists\n- New Show word forms: open a word's forms under its lookup result (gave → give, given, giving)\n- Redesigned spellcheck dictionary screens, with Try a word\n- Download Hunspell spellcheck dictionaries for about 90 languages from the app",
-  "zhcnDesc": "- 拼写检查支持 Hunspell 词典（.aff + .dic），涵盖约 100 种语言，并继续支持 SymSpell 词频表\n- 新增“显示词形变化”：在查词结果下方展开单词的各种词形（gave → give, given, giving）\n- 重新设计了拼写检查词典页面，新增“试查单词”\n- 可在应用内下载约 90 种语言的 Hunspell 拼写检查词典",
-  "zhtwDesc": "- 拼寫檢查支援 Hunspell 詞典（.aff + .dic），涵蓋約 100 種語言，並繼續支援 SymSpell 詞頻表\n- 新增「顯示詞形變化」：在查詞結果下方展開單詞的各種詞形（gave → give, given, giving）\n- 重新設計了拼寫檢查詞典頁面，新增「試查單詞」\n- 可在應用程式內下載約 90 種語言的 Hunspell 拼寫檢查詞典"
+  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.0.apk",
+  "enDesc": "- New ODIX dictionary format (experimental): open .odix files, or convert MDX dictionaries in Dictionary List for faster lookups\n- New Edit Entry: replace, hide or add entries in any local dictionary without changing its files\n- Merge your edits into an ODIX dictionary's file\n- Open dictionary folder in the Dictionary List menu",
+  "zhcnDesc": "- 新增 ODIX 词典格式（实验性）：可直接打开 .odix 文件，也可在词典管理中把 MDX 词典转换为 ODIX，查词更快\n- 新增“编辑词条”：替换、隐藏或新增任何本地词典的词条，不改动词典文件\n- 可将修改合并到 ODIX 词典文件中\n- 词典管理菜单新增“打开词典所在文件夹”",
+  "zhtwDesc": "- 新增 ODIX 詞典格式（實驗性）：可直接開啟 .odix 檔案，也可在詞典管理中把 MDX 詞典轉換為 ODIX，查詞更快\n- 新增「編輯詞條」：替換、隱藏或新增任何本機詞典的詞條，不改動詞典檔案\n- 可將修改合併到 ODIX 詞典檔案中\n- 詞典管理選單新增「開啟詞典所在資料夾」"
 }
