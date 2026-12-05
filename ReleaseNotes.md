@@ -5,7 +5,7 @@
 ### Changelog
 
 * New dictionary format: **ODIX** (experimental). An ODIX dictionary is one `.odix` file made from an MDX dictionary. It opens and looks words up faster than the MDX, and it can hold a full-text index. Add `.odix` files the same way as MDX files: **Add Local Dictionary**, **Scan For Dictionaries**, the PC Console upload and relinking a dictionary all accept them. Pictures, sounds and styles come from the ZIP packed beside it, or from the MDD files of the same name.
-* Added **Convert to ODIX** to **Dictionary List**: under **More actions** in an MDX dictionary's menu, or in the menu for a selection of several. Each ODIX file is saved next to its MDX, and the MDX is kept. Options: **Add a full-text index** makes whole-word Full Text Search much faster, but the file is larger and the conversion takes longer. **Pack resources into a ZIP** copies the MDD files and the files beside the dictionary into `<name>.zip`. **Characters to ignore in keys** is empty by default; with `-`, for example, e-mail and email find each other. When the conversion is done, choose **Replace MDX entries**, which keeps each dictionary's name, groups, order, bookmarks and comments, or **Add as new**. **Dictionary Info** shows the characters an ODIX dictionary ignores. ODIX isn't available on x86_64 devices, such as most emulators.
+* Added **Convert to ODIX** to **Dictionary List**: under **More actions** in an MDX dictionary's menu, or in the menu for a selection of several. Each ODIX file is saved next to its MDX, and the MDX is kept. Options: **Add a full-text index** makes whole-word Full Text Search much faster, but the file is larger and the conversion takes longer. **Pack resources into a ZIP** copies the MDD files and the files beside the dictionary into `<name>.zip`. **Characters to ignore in keys** is empty by default; with `-`, for example, e-mail and email find each other. When the conversion is done, choose **Replace MDX entries**, which keeps each dictionary's name, groups, order, bookmarks and comments, or **Add as new**. **Dictionary Info** shows the characters an ODIX dictionary ignores.
 * Added **Edit Entry**, to change the entries of any local dictionary (MDX, ODIX or TangoDict) without changing its files. In the lookup results, tap the dictionary's name and choose **Edit Entry**. You can replace an entry's content, hide it (**Hide entry**), or add a new entry for the word (**New entry** in the **Entry** list). **Visual** edits the text in place and keeps the dictionary's styles, sounds and links; **HTML** edits the source; a new entry is written in **Rich text**. **Show original** shows the dictionary's own content, and **Remove my edits** brings it back. Your edits appear in lookups, Full Text Search and the PC Console, and an added entry is found like the dictionary's own. Edits are kept in the app, apart from the dictionary files, and are not included in backups yet.
 * For an ODIX dictionary with edits, **Merge Edits into ODIX** (under **More actions** in **Dictionary List**) writes them into the file. The old file is kept as `.bak`, and the merged edits are removed from the app.
 * Added **Open dictionary folder** to a local dictionary's menu in **Dictionary List**. It opens the App File Explorer at the folder that holds the dictionary file, even outside the DictTango folder.
@@ -14,7 +14,7 @@
 ---
 ### 更新日志
 * 新增词典格式 **ODIX**（实验性功能）。ODIX 词典是由 MDX 词典转换而来的单个 `.odix` 文件，打开和查词都比 MDX 更快，还可以包含全文索引。添加 `.odix` 文件的方式与 MDX 相同：“添加本地词典文件”、“扫描本地词典文件”、电脑控制台上传和重新关联词典都支持该格式。图片、声音和样式来自旁边打包的 ZIP 文件，或同名的 MDD 文件。
-* “词典管理”新增“转换为 ODIX”：在 MDX 词典菜单的“更多操作”中，或多选词典后的菜单中。每个 ODIX 文件都保存在对应的 MDX 旁边，MDX 文件保留不动。选项：“添加全文索引”可大幅加快整词全文检索，但文件更大，转换时间更长；“把资源打包为 ZIP”会把 MDD 文件和词典旁边的文件复制到 `<名称>.zip`；“查词时忽略的字符”默认为空，例如填入 `-` 后，e-mail 与 email 可互相查到。转换完成后，可选择“替换 MDX 条目”（保留每本词典的名称、分组、顺序、书签和批注）或“作为新词典添加”。“词典信息”会显示 ODIX 词典查词时忽略的字符。x86_64 设备（例如大多数模拟器）不支持 ODIX。
+* “词典管理”新增“转换为 ODIX”：在 MDX 词典菜单的“更多操作”中，或多选词典后的菜单中。每个 ODIX 文件都保存在对应的 MDX 旁边，MDX 文件保留不动。选项：“添加全文索引”可大幅加快整词全文检索，但文件更大，转换时间更长；“把资源打包为 ZIP”会把 MDD 文件和词典旁边的文件复制到 `<名称>.zip`；“查词时忽略的字符”默认为空，例如填入 `-` 后，e-mail 与 email 可互相查到。转换完成后，可选择“替换 MDX 条目”（保留每本词典的名称、分组、顺序、书签和批注）或“作为新词典添加”。“词典信息”会显示 ODIX 词典查词时忽略的字符。
 * 新增“编辑词条”，可修改任何本地词典（MDX、ODIX 或 TangoDict）的词条，而不改动词典文件。在查词结果中点按词典名称，然后选择“编辑词条”。可以替换词条内容、隐藏词条（“隐藏词条”），或为该词新增词条（在“词条”列表中选择“新词条”）。“可视”模式直接修改文字，保留词典的样式、发音和链接；“HTML”模式修改源代码；新词条用“富文本”编写。“查看原文”显示词典原本的内容，“删除我的修改”可恢复原样。修改会体现在查词、全文检索和 电脑控制台中，新增的词条也能像词典原有词条一样查到。修改保存在应用中，与词典文件分开，目前尚未包含在备份中。
 * 有修改的 ODIX 词典可以使用“将修改合并到 ODIX”（在“词典管理”的“更多操作”中），把修改写入文件。原文件保留为 `.bak`，合并后的修改会从应用中移除。
 * “词典管理”中本地词典的菜单新增“打开词典所在文件夹”，会在“App 文件浏览器”中打开词典文件所在的文件夹，即使它不在 DictTango 文件夹中。
@@ -27,10 +27,11 @@
 ### 更新日誌
 
 * 新增詞典格式 **ODIX**（實驗性功能）。ODIX 詞典是由 MDX 詞典轉換而來的單個 `.odix` 檔案，開啟和查詞都比 MDX 更快，還可以包含全文索引。加入 `.odix` 檔案的方式與 MDX 相同：「添加本地詞典文件」、「掃描本地詞典文件」、电脑控制台上傳和重新關聯詞典都支援該格式。圖片、聲音和樣式來自旁邊打包的 ZIP 檔，或同名的 MDD 檔。
-* 「詞典管理」新增「轉換為 ODIX」：在 MDX 詞典選單的「更多操作」中，或多選詞典後的選單中。每個 ODIX 檔案都儲存在對應的 MDX 旁邊，MDX 檔案保留不動。選項：「加入全文索引」可大幅加快整詞全文檢索，但檔案更大，轉換時間更長；「把資源打包為 ZIP」會把 MDD 檔案和詞典旁邊的檔案複製到 `<名稱>.zip`；「查詞時忽略的字元」預設為空，例如填入 `-` 後，e-mail 與 email 可互相查到。轉換完成後，可選擇「取代 MDX 項目」（保留每本詞典的名稱、群組、順序、書籤和批註）或「作為新詞典加入」。「詞典信息」會顯示 ODIX 詞典查詞時忽略的字元。x86_64 裝置（例如大多數模擬器）不支援 ODIX。
+* 「詞典管理」新增「轉換為 ODIX」：在 MDX 詞典選單的「更多操作」中，或多選詞典後的選單中。每個 ODIX 檔案都儲存在對應的 MDX 旁邊，MDX 檔案保留不動。選項：「加入全文索引」可大幅加快整詞全文檢索，但檔案更大，轉換時間更長；「把資源打包為 ZIP」會把 MDD 檔案和詞典旁邊的檔案複製到 `<名稱>.zip`；「查詞時忽略的字元」預設為空，例如填入 `-` 後，e-mail 與 email 可互相查到。轉換完成後，可選擇「取代 MDX 項目」（保留每本詞典的名稱、群組、順序、書籤和批註）或「作為新詞典加入」。「詞典信息」會顯示 ODIX 詞典查詞時忽略的字元。
 * 新增「編輯詞條」，可修改任何本機詞典（MDX、ODIX 或 TangoDict）的詞條，而不改動詞典檔案。在查詞結果中點按詞典名稱，然後選擇「編輯詞條」。可以替換詞條內容、隱藏詞條（「隱藏詞條」），或為該詞新增詞條（在「詞條」清單中選擇「新詞條」）。「視覺」模式直接修改文字，保留詞典的樣式、發音和連結；「HTML」模式修改原始碼；新詞條用「富文字」編寫。「查看原文」顯示詞典原本的內容，「刪除我的修改」可恢復原樣。修改會反映在查詞、全文檢索和 电脑控制台中，新增的詞條也能像詞典原有詞條一樣查到。修改儲存在應用程式中，與詞典檔案分開，目前尚未包含在備份中。
 * 有修改的 ODIX 詞典可以使用「將修改合併到 ODIX」（在「詞典管理」的「更多操作」中），把修改寫入檔案。原檔案保留為 `.bak`，合併後的修改會從應用程式中移除。
 * 「詞典管理」中本機詞典的選單新增「開啟詞典所在資料夾」，會在「App 文件瀏覽器」中開啟詞典檔案所在的資料夾，即使它不在 DictTango 資料夾中。
+
 
 
 # v2.4.0.3  (2026-11-29)
