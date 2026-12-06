@@ -1,9 +1,9 @@
 {
-  "versionCode": 2500,
-  "versionName": "2.5.0.0",
+  "versionCode": 2501,
+  "versionName": "2.5.0.1",
   "url": "https://github.com/Jimex/DictTango-Android",
-  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.0.apk",
-  "enDesc": "- New ODIX dictionary format (experimental): open .odix files, or convert MDX dictionaries in Dictionary List for faster lookups\n- New Edit Entry: replace, hide or add entries in any local dictionary without changing its files\n- Merge your edits into an ODIX dictionary's file\n- Open dictionary folder in the Dictionary List menu",
-  "zhcnDesc": "- 新增 ODIX 词典格式（实验性）：可直接打开 .odix 文件，也可在词典管理中把 MDX 词典转换为 ODIX，查词更快\n- 新增“编辑词条”：替换、隐藏或新增任何本地词典的词条，不改动词典文件\n- 可将修改合并到 ODIX 词典文件中\n- 词典管理菜单新增“打开词典所在文件夹”",
-  "zhtwDesc": "- 新增 ODIX 詞典格式（實驗性）：可直接開啟 .odix 檔案，也可在詞典管理中把 MDX 詞典轉換為 ODIX，查詞更快\n- 新增「編輯詞條」：替換、隱藏或新增任何本機詞典的詞條，不改動詞典檔案\n- 可將修改合併到 ODIX 詞典檔案中\n- 詞典管理選單新增「開啟詞典所在資料夾」"
+  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.1.apk",
+  "enDesc": "- Fixed Tap Anywhere in web pages: selecting a word in Chrome or in another app's web page shows the bottom sheet again (Android 16 and later)\n- Turning off Tap Anywhere offers to open the Accessibility settings\n- Fixed Edit Entry: switching between the Visual and HTML tabs no longer breaks the content\n- Export Edits and Clear Edits in Dictionary List: export a dictionary's edits as MDX source, JSON or an ODIX merge patch, then clear them\n- Very long ODIX entries open much faster",
+  "zhcnDesc": "- 修复了网页中的“Tap Anywhere”：在 Chrome 或其他应用的网页中选择单词后重新显示底部弹出面板（Android 16 及以上版本）\n- 关闭“Tap Anywhere”时可打开辅助功能设置\n- 修复了“编辑词条”：在“可视”和“HTML”标签之间切换不再破坏词条内容\n- 词典列表新增“导出修改”和“清除修改”：可将词典的修改导出为 MDX 源文件、JSON 或 ODIX 合并补丁，然后清除\n- ODIX 词典中很长的词条打开速度大幅提升",
+  "zhtwDesc": "- 修正了網頁中的「Tap Anywhere」：在 Chrome 或其他應用的網頁中選取單詞後重新顯示底部彈出面板（Android 16 及以上版本）\n- 關閉「Tap Anywhere」時可開啟輔助使用設定\n- 修正了「編輯詞條」：在「視覺」和「HTML」標籤之間切換不再破壞詞條內容\n- 詞典列表新增「匯出修改」和「清除修改」：可將詞典的修改匯出為 MDX 原始檔、JSON 或 ODIX 合併補丁，然後清除\n- ODIX 詞典中很長的詞條開啟速度大幅提升"
 }
