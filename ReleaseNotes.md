@@ -1,3 +1,38 @@
+# v2.5.0.1  (2026-12-06)
+
+### English
+
+### Changelog
+
+* Fixed **Tap Anywhere** in web pages: selecting a word in Chrome, or in a web page shown inside another app (for example a mail body or a help page), showed no bottom sheet, because newer versions of Chrome and Android System WebView no longer report the selection in the old way. It works again on Android 16 and later, including bold words and selections that run across a link. Text boxes and selectable text in other apps work as before.
+* When you turn off **Tap Anywhere** while DictTango still has Accessibility access, DictTango asks whether to open the Accessibility settings, where you can turn DictTango off as well.
+* Fixed **Edit Entry**: switching between the Visual and HTML tabs a few times broke the entry's content (spaces turned into "+" and some characters were lost).
+* Added **Export Edits** and **Clear Edits** under **More actions** in **Dictionary List**, for a dictionary with edits that are not merged into its file. Export saves them as MDX source (`.txt`, for MdxBuilder), as JSON, or as an ODIX merge patch (`.jsonl`, for `odix-cli merge`), and then asks whether to clear the exported edits from the app. Clear removes all the dictionary's edits, after offering to export them first.
+* Very long entries in ODIX dictionaries open much faster: an entry of several megabytes with many links now loads in a fraction of a second instead of a few seconds.
+
+
+---
+### 更新日志
+* 修复了网页中的“Tap Anywhere”：在 Chrome 或其他应用内置的网页中（例如邮件正文或帮助页面）选择单词后不显示底部弹出面板，原因是新版 Chrome 和 Android System WebView 不再以旧的方式报告选中的内容。现在在 Android 16 及以上版本中恢复正常，粗体单词和跨越链接的选择也可以查词。其他应用中的文本输入框和可选择的文字不受影响。
+* 关闭“Tap Anywhere”时，如果 DictTango 仍有辅助功能权限，会询问是否打开辅助功能设置，以便一并关闭 DictTango。
+* 修复了“编辑词条”：在“可视”和“HTML”标签之间切换几次后，词条内容会被破坏（空格变成“+”，部分字符丢失）。
+* 在“词典列表”的“更多操作”中新增“导出修改”和“清除修改”，适用于有尚未合并到词典文件的修改的词典。导出可保存为 MDX 源文件（`.txt`，用于 MdxBuilder）、JSON 或 ODIX 合并补丁（`.jsonl`，用于 `odix-cli merge`），然后询问是否从应用中清除已导出的修改。“清除修改”会删除该词典的全部修改，删除前可选择先导出。
+* ODIX 词典中很长的词条打开速度大幅提升：数 MB 且含大量链接的词条，加载时间从数秒缩短到不到一秒。
+
+
+---
+
+### 繁體
+
+### 更新日誌
+
+* 修正了網頁中的「Tap Anywhere」：在 Chrome 或其他應用內建的網頁中（例如郵件內文或說明頁面）選取單詞後不顯示底部彈出面板，原因是新版 Chrome 和 Android System WebView 不再以舊的方式回報選取的內容。現在在 Android 16 及以上版本中恢復正常，粗體單詞和跨越連結的選取也可以查詞。其他應用中的文字輸入框和可選取的文字不受影響。
+* 關閉「Tap Anywhere」時，如果 DictTango 仍有輔助使用權限，會詢問是否開啟輔助使用設定，以便一併關閉 DictTango。
+* 修正了「編輯詞條」：在「視覺」和「HTML」標籤之間切換幾次後，詞條內容會被破壞（空格變成「+」，部分字元遺失）。
+* 在「詞典列表」的「更多操作」中新增「匯出修改」和「清除修改」，適用於有尚未合併到詞典檔案的修改的詞典。匯出可儲存為 MDX 原始檔（`.txt`，用於 MdxBuilder）、JSON 或 ODIX 合併補丁（`.jsonl`，用於 `odix-cli merge`），然後詢問是否從應用程式中清除已匯出的修改。「清除修改」會刪除該詞典的全部修改，刪除前可選擇先匯出。
+* ODIX 詞典中很長的詞條開啟速度大幅提升：數 MB 且含大量連結的詞條，載入時間從數秒縮短到不到一秒。
+
+
 # v2.5.0.0  (2026-12-05)
 
 ### English
