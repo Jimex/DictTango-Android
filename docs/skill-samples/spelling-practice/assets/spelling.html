@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/spelling.css">
+</head>
+<body>
+  <header><span id="title"></span><span id="count"></span></header>
+  <main>
+    <p id="hint"></p>
+    <div id="form" class="row">
+      <input id="answer" autocomplete="off" enterkeyhint="done" autocapitalize="none" autocorrect="off" spellcheck="false">
+      <button id="check" type="button"></button>
+    </div>
+    <p id="result" aria-live="polite"></p>
+  </main>
+  <footer>
+    <button id="reveal" type="button"></button>
+    <button id="next" type="button"></button>
+  </footer>
+  <script src="js/spelling.js"></script>
+</body>
+</html>

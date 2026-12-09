@@ -1,0 +1,125 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; overflow: hidden; font: 13px/1.3 system-ui, sans-serif; }
+  #map { position: absolute; inset: 0; overflow: hidden; background: #aad3df; touch-action: none; cursor: grab; }
+  #map.dragging { cursor: grabbing; }
+  #tiles img { position: absolute; width: 256px; height: 256px; user-select: none; -webkit-user-drag: none; }
+  #pin { position: absolute; width: 26px; height: 26px; margin: -26px 0 0 -13px; pointer-events: none; }
+  #label { position: absolute; left: 8px; top: 8px; right: 56px; padding: 6px 10px; border-radius: 10px;
+    background: rgba(255,255,255,.92); color: #1b1b1b; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+  #label b { display: block; font-size: 14px; }
+  #label:empty { display: none; }
+  #controls { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 6px; }
+  #controls button { width: 38px; height: 38px; font-size: 20px; line-height: 1; border: 0; border-radius: 10px;
+    background: rgba(255,255,255,.92); color: #1b1b1b; box-shadow: 0 1px 4px rgba(0,0,0,.25); cursor: pointer; }
+  #credit { position: absolute; right: 0; bottom: 0; padding: 2px 6px; font-size: 11px;
+    background: rgba(255,255,255,.8); color: #333; }
+</style>
+</head>
+<body>
+<div id="map"><div id="tiles"></div>
+  <svg id="pin" viewBox="0 0 24 24"><path fill="#d32f2f" stroke="#fff" stroke-width="1.5"
+    d="M12 1.5a7.5 7.5 0 0 0-7.5 7.5c0 5.6 7.5 13.5 7.5 13.5s7.5-7.9 7.5-13.5A7.5 7.5 0 0 0 12 1.5z"/>
+    <circle cx="12" cy="9" r="2.8" fill="#fff"/></svg>
+</div>
+<div id="label"></div>
+<div id="controls">
+  <button id="in" type="button" aria-label="Zoom in">+</button>
+  <button id="out" type="button" aria-label="Zoom out">−</button>
+  <button id="home" type="button" aria-label="Back to the place">◎</button>
+</div>
+<div id="credit">© OpenStreetMap contributors</div>
+<script>
+// A small slippy map: OpenStreetMap tiles as images (the only thing this skill's page loads from the
+// network, through dicttango-html-hosts), panned with a finger or mouse and zoomed with the buttons.
+(function () {
+  var data = {};
+  try { data = JSON.parse(decodeURIComponent(location.hash.slice(1))) || {}; } catch (e) { data = {}; }
+  var lat = Number(data.lat), lon = Number(data.lon);
+  if (!isFinite(lat) || !isFinite(lon)) { lat = 0; lon = 0; }
+  var home = { lat: lat, lon: lon, zoom: Math.min(17, Math.max(2, Number(data.zoom) || 11)) };
+
+  var map = document.getElementById("map"), layer = document.getElementById("tiles"), pin = document.getElementById("pin");
+  var label = document.getElementById("label");
+  if (data.place) {
+    var b = document.createElement("b"); b.textContent = data.place; label.appendChild(b);
+    if (data.note) label.appendChild(document.createTextNode(data.note));
+  }
+
+  var TILE = 256, MIN_ZOOM = 2, MAX_ZOOM = 18;
+  var zoom = home.zoom, center = project(home.lat, home.lon, zoom), cache = {};
+
+  // World pixel position of a latitude and longitude at a zoom level (Web Mercator).
+  function project(la, lo, z) {
+    var size = TILE * Math.pow(2, z), s = Math.sin(la * Math.PI / 180);
+    return { x: (lo + 180) / 360 * size, y: (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * size };
+  }
+
+  function render() {
+    var w = map.clientWidth, h = map.clientHeight, n = Math.pow(2, zoom);
+    var left = center.x - w / 2, top = center.y - h / 2, wanted = {};
+    for (var ty = Math.floor(top / TILE); ty <= Math.floor((top + h) / TILE); ty++) {
+      if (ty < 0 || ty >= n) continue;
+      for (var tx = Math.floor(left / TILE); tx <= Math.floor((left + w) / TILE); tx++) {
+        var key = zoom + "/" + tx + "/" + ty, img = cache[key];
+        if (!img) {
+          img = cache[key] = document.createElement("img");
+          img.alt = ""; img.draggable = false;
+          img.src = "https://tile.openstreetmap.org/" + zoom + "/" + (((tx % n) + n) % n) + "/" + ty + ".png";
+          layer.appendChild(img);
+        }
+        img.style.left = (tx * TILE - left) + "px";
+        img.style.top = (ty * TILE - top) + "px";
+        wanted[key] = true;
+      }
+    }
+    for (var k in cache) if (!wanted[k]) { layer.removeChild(cache[k]); delete cache[k]; }
+    var p = project(home.lat, home.lon, zoom);
+    pin.style.left = (p.x - left) + "px";
+    pin.style.top = (p.y - top) + "px";
+  }
+
+  function setZoom(z) {
+    z = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, z));
+    if (z === zoom) return;
+    var f = Math.pow(2, z - zoom);
+    center = { x: center.x * f, y: center.y * f };
+    zoom = z;
+    render();
+  }
+
+  var drag = null;
+  map.addEventListener("pointerdown", function (e) {
+    drag = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    map.setPointerCapture(e.pointerId);
+    map.classList.add("dragging");
+  });
+  map.addEventListener("pointermove", function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    center = { x: center.x - (e.clientX - drag.x), y: center.y - (e.clientY - drag.y) };
+    drag.x = e.clientX; drag.y = e.clientY;
+    render();
+  });
+  function endDrag() { drag = null; map.classList.remove("dragging"); }
+  map.addEventListener("pointerup", endDrag);
+  map.addEventListener("pointercancel", endDrag);
+  map.addEventListener("dblclick", function () { setZoom(zoom + 1); });
+  map.addEventListener("wheel", function (e) { e.preventDefault(); setZoom(zoom + (e.deltaY < 0 ? 1 : -1)); }, { passive: false });
+
+  document.getElementById("in").addEventListener("click", function () { setZoom(zoom + 1); });
+  document.getElementById("out").addEventListener("click", function () { setZoom(zoom - 1); });
+  document.getElementById("home").addEventListener("click", function () {
+    zoom = home.zoom; center = project(home.lat, home.lon, zoom); render();
+  });
+  window.addEventListener("resize", render);
+  render();
+})();
+</script>
+</body>
+</html>
