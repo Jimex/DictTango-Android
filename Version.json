@@ -1,9 +1,9 @@
 {
-  "versionCode": 2501,
-  "versionName": "2.5.0.1",
+  "versionCode": 2502,
+  "versionName": "2.5.0.2",
   "url": "https://github.com/Jimex/DictTango-Android",
-  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.1.apk",
-  "enDesc": "- Fixed Tap Anywhere in web pages: selecting a word in Chrome or in another app's web page shows the bottom sheet again (Android 16 and later)\n- Turning off Tap Anywhere offers to open the Accessibility settings\n- Fixed Edit Entry: switching between the Visual and HTML tabs no longer breaks the content\n- Export Edits and Clear Edits in Dictionary List: export a dictionary's edits as MDX source, JSON or an ODIX merge patch, then clear them\n- Very long ODIX entries open much faster",
-  "zhcnDesc": "- 修复了网页中的“Tap Anywhere”：在 Chrome 或其他应用的网页中选择单词后重新显示底部弹出面板（Android 16 及以上版本）\n- 关闭“Tap Anywhere”时可打开辅助功能设置\n- 修复了“编辑词条”：在“可视”和“HTML”标签之间切换不再破坏词条内容\n- 词典列表新增“导出修改”和“清除修改”：可将词典的修改导出为 MDX 源文件、JSON 或 ODIX 合并补丁，然后清除\n- ODIX 词典中很长的词条打开速度大幅提升",
-  "zhtwDesc": "- 修正了網頁中的「Tap Anywhere」：在 Chrome 或其他應用的網頁中選取單詞後重新顯示底部彈出面板（Android 16 及以上版本）\n- 關閉「Tap Anywhere」時可開啟輔助使用設定\n- 修正了「編輯詞條」：在「視覺」和「HTML」標籤之間切換不再破壞詞條內容\n- 詞典列表新增「匯出修改」和「清除修改」：可將詞典的修改匯出為 MDX 原始檔、JSON 或 ODIX 合併補丁，然後清除\n- ODIX 詞典中很長的詞條開啟速度大幅提升"
+  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.2.apk",
+  "enDesc": "- Redesigned the lookup history under the search box: copied text, most looked-up words and recent words\n- Redesigned Lookup History: sort by Recent, Most or A–Z, and reverse the order\n- Hide the Tango or Ask AI floating button by dragging it onto \"Drop here to hide\"\n- Fixed the Ask AI floating button using the Tango button's transparency\n- A dictionary group can set the default Word Book category for words added from its lookups\n- Add To Word Book keeps the Add button in view with many categories, and can search them\n- A word can be in more than one category\n- Option to open online images in the image viewer (Dictionary Settings → View online images)\n- AI Chat skills: show a dictionary's original entry in the chat (Tools → Skills)\n- Import your own skills, and type / to use a skill\n- PC Console AI Chat shows the entries skills show\n- Fixed AI Chat clearing the chat when the phone is rotated",
+  "zhcnDesc": "- 重新设计了搜索框下的查词历史：复制的文字、最常查询和最近查询的单词\n- 重新设计了“查词历史”：可按最近、最常查或 A–Z 排序，并可反向排列\n- 将 Tango 或向AI提问悬浮按钮拖到“拖到此处隐藏”即可隐藏\n- 修复了向AI提问悬浮按钮使用 Tango 悬浮按钮透明度的问题\n- 词典分组可设置单词本的默认类别，用于在该分组中查词时添加的单词\n- “添加到单词本”在类别很多时添加按钮始终可见，并可搜索类别\n- 一个单词可以属于多个类别\n- 新增选项，可在图片查看器中打开在线图片（词典设置 → 查看在线图片）\n- AI 聊天新增技能：在聊天中显示词典的原始词条（工具 → 技能）\n- 可导入自己的技能，并可输入 / 直接使用技能\n- 电脑控制台的 AI 聊天也会显示技能打开的词条\n- 修复了旋转手机时 AI 聊天被清空的问题",
+  "zhtwDesc": "- 重新設計了搜尋框下的查詞歷史：複製的文字、最常查詢和最近查詢的單詞\n- 重新設計了「查詞歷史」：可按最近、最常查或 A–Z 排序，並可反向排列\n- 將 Tango 或向AI提問懸浮按鈕拖到「拖到此處隱藏」即可隱藏\n- 修正了向AI提問懸浮按鈕使用 Tango 懸浮按鈕透明度的問題\n- 詞典分組可設定單詞本的預設類別，用於在該分組中查詞時新增的單詞\n- 「添加到單詞本」在類別很多時添加按鈕始終可見，並可搜尋類別\n- 一個單詞可以屬於多個類別\n- 新增選項，可在圖片查看器中開啟線上圖片（詞典設定 → 查看線上圖片）\n- AI 聊天新增技能：在聊天中顯示詞典的原始詞條（工具 → 技能）\n- 可匯入自己的技能，並可輸入 / 直接使用技能\n- 電腦控制台的 AI 聊天也會顯示技能開啟的詞條\n- 修正了旋轉手機時 AI 聊天被清空的問題"
 }
