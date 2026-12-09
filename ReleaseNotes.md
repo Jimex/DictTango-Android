@@ -1,3 +1,111 @@
+# v2.5.0.2  (2026-12-08)
+
+### English
+
+### Changelog
+
+#### AI Chat skills
+
+* **AI Chat skills**: ready-made ways of doing a task, which the model reads only when your message needs one. Turn them on or off under **Tools → Skills**. The first one, **Original Entry Viewer**, shows a dictionary's original entry under the reply, with the dictionary's own styles and fonts: for example, "@OED show the original entry for test". The entry isn't sent to the AI service. Tap a link in the entry to open that word in the floating window, or a sound icon to play it.
+* Two new skills make learning cards in the chat. **Vocabulary Card** makes a card for a word, with definitions, examples and synonyms, and a button that adds the word to the **Word Book**: try `/vocabulary-card serendipity`. **Word Quiz** makes a short quiz on words you choose, which you answer in the chat: try `/word-quiz 5 questions on words about weather`. Both work in the PC Console too.
+* Skills can now show their own interactive pages, such as the new **Flashcards** skill: try `/flashcards 8 words about the sea`. On the phone, tap **Open** on the card under the reply; in the PC Console the page shows under the reply. A page runs on its own, apart from the app and the chat: it can't read your data, use the network (except sites its skill lists, shown when you import it) or talk to the AI service. To make one, see "Making your own skill" in the user manual.
+* Type **/** at the start of an AI Chat message to use a skill yourself, for example `/dictionary-original-viewer cupel`. This helps small models, which often don't use a skill on their own.
+* Import your own skills from a `.zip` file with **Tools → Skills → Import a skill**. An imported skill starts switched off; long-press it to delete it. Its instructions are sent to the AI service, and its scripts run in a sandbox with no network or file access.
+* AI Chat in the PC Console now shows the entries that skills show, under the reply.
+
+#### Lookup history
+
+* Redesigned the lookup history shown under the empty search box. **Look up copied text** shows the copied text (when clipboard capturing is on) and looks it up with one tap. **Looked up most** shows the words you look up most, with their counts, and **Recent** lists your latest words with when you looked them up. Tap **Edit** to remove words one by one or clear them all, and **See all** to open **Lookup History**, where the word you tap comes back to the search box.
+* Redesigned **Lookup History**: sort by **Recent**, **Most** or **A–Z**, and tap the selected sort again to reverse it. Each word shows when you last looked it up and how often, with a bar compared with your most looked-up word. Tapping a word looks it up.
+
+#### Word Book
+
+* A dictionary group can now set a **Word book category**: in **Dictionary Group**, tap a group and choose the category. Words you add to the **Word Book** while looking up in that group are put in that category by default.
+* **Add To Word Book** keeps the note and the Add button in view however many categories you have: only the categories scroll. With 10 or more categories, a **Search categories** box filters them. If no category has the name you type, tap **Add "name"** to add it and pick it.
+* A word can now be in more than one category. In **Add To Word Book**, pick one or more categories. The first one you pick is the word's main category, which is used when sorting by category. In **Edit word**, add or remove the other categories under **Also in**. The **Word Book** list shows all of a word's categories, and filtering by a category, **Read Words** and **Hangman Game** include every word in it. Export and import keep the extra categories; in a `.txt` file to import, separate several categories with `;` (for example `word|GRE;Travel|note`). Backups include them too.
+
+#### Other changes
+
+* To hide the Tango or Ask AI floating button, drag it onto **Drop here to hide** at the bottom of the screen. The notification can now also show or hide the Ask AI button.
+* Online (web) images in a dictionary entry can now open in the image viewer. Turn on **View online images** in **Settings → Dictionary Settings**. The images are downloaded again before the viewer opens, so loading can take a while and uses network data. **Block network connection** still applies to offline dictionaries.
+
+#### Fixes
+
+* Fixed the Ask AI floating button using the Tango button's transparency.
+* Fixed AI Chat clearing the chat and reloading the model when the phone was rotated.
+
+
+---
+### 更新日志
+
+#### AI 聊天技能
+
+* AI 聊天新增“技能”：完成某项任务的现成方法，只有消息需要时模型才会读取。在“工具 → 技能”中开关。第一个技能“原始词条查看器”在回复下方显示词典的原始词条，保留词典自己的样式和字体，例如“@OED show the original entry for test”。词条内容不会发送给 AI 服务。点词条中的链接可在悬浮窗口中打开该单词，点发音图标可播放发音。
+* 新增两个技能，在聊天中制作学习卡片。“单词卡”为单词制作一张卡片，包含释义、例句和同义词，并可通过按钮把单词加入“单词本”：试试 `/vocabulary-card serendipity`。“单词测验”根据你选的单词出一份小测验，直接在聊天中作答：试试 `/word-quiz 关于天气的单词出 5 道题`。两者在电脑控制台中也能使用。
+* 技能现在可以显示自己的交互页面，例如新的“单词闪卡”技能：试试 `/flashcards 关于大海的 8 个单词`。在手机上，点回复下方卡片中的“打开”；在电脑控制台中，页面直接显示在回复下方。页面独立运行，与应用和聊天隔离：不能读取你的数据，不能联网（技能列出的网站除外，导入时会显示），也不能与 AI 服务通信。自己制作请参阅用户手册中的“制作自己的技能”。
+* 在 AI 聊天消息开头输入 / 可直接使用技能，例如 `/dictionary-original-viewer cupel`。这对小模型很有帮助，小模型常常不会自行使用技能。
+* 可通过“工具 → 技能 → 导入技能”从 `.zip` 文件导入自己的技能。导入的技能默认关闭，长按可删除。技能的说明会发送给 AI 服务，其脚本在沙盒中运行，无法访问网络和文件。
+* 电脑控制台的 AI 聊天现在也会在回复下方显示技能打开的词条。
+
+#### 查词历史
+
+* 重新设计了搜索框为空时显示的查词历史。“查询复制的文字”显示复制的文字（开启剪贴板捕获时），点一下即可查询。“最常查询”显示最常查的单词及次数，“最近查询”列出最近查过的单词和查询时间。点“编辑”可逐个删除或全部清除，点“查看全部”打开“查词历史”，点选的单词会返回到搜索框。
+* 重新设计了“查词历史”：可按“最近”“最常查”或“A–Z”排序，再点一次当前排序可反向排列。每个单词显示上次查询的时间和次数，并以横条与最常查的单词对比。点单词即可查询。
+
+#### 单词本
+
+* 词典分组现在可以设置“单词本类别”：在“词典分组”中点一个分组并选择类别。在该分组中查词时添加到单词本的单词，默认放入该类别。
+* “添加到单词本”无论有多少类别，备注和添加按钮都始终可见，只有类别部分可以滚动。类别达到 10 个或以上时，可用“搜索类别”筛选。如果没有与输入名称相同的类别，点“添加“名称””即可添加并选中该类别。
+* 一个单词现在可以属于多个类别。在“添加到单词本”中可选一个或多个类别，最先选的是单词的主类别，按类别排序时使用主类别。在“编辑单词”的“同时属于”中可添加或移除其他类别。“单词本”列表显示单词的所有类别，按类别筛选、“朗读单词”和“猜单词游戏”都会包含该类别下的所有单词。导出和导入会保留其他类别；导入 `.txt` 文件时，多个类别用 `;` 分隔（例如 `word|GRE;Travel|note`）。备份也包含这些类别。
+
+#### 其他改进
+
+* 将 Tango 或向AI提问悬浮按钮拖到屏幕底部的“拖到此处隐藏”即可隐藏。通知栏中现在也可以显示或隐藏向AI提问悬浮按钮。
+* 词条中的在线（网络）图片现在可以在图片查看器中打开。在“设置 → 词典设置”中开启“查看在线图片”。打开查看器前图片需要重新下载，加载可能需要一些时间，并会消耗网络流量。对离线词典，“阻止网络连接”仍然有效。
+
+#### 问题修复
+
+* 修复了向AI提问悬浮按钮使用 Tango 悬浮按钮透明度的问题。
+* 修复了旋转手机时 AI 聊天被清空并重新加载模型的问题。
+
+
+---
+
+### 繁體
+
+### 更新日誌
+
+#### AI 聊天技能
+
+* AI 聊天新增「技能」：完成某項任務的現成方法，只有訊息需要時模型才會讀取。在「工具 → 技能」中開關。第一個技能「原始詞條檢視器」在回覆下方顯示詞典的原始詞條，保留詞典自己的樣式和字型，例如「@OED show the original entry for test」。詞條內容不會傳送給 AI 服務。點詞條中的連結可在懸浮視窗中開啟該單詞，點發音圖示可播放發音。
+* 新增兩個技能，在聊天中製作學習卡片。「單字卡」為單字製作一張卡片，包含釋義、例句和同義詞，並可透過按鈕把單字加入「單詞本」：試試 `/vocabulary-card serendipity`。「單字測驗」根據你選的單字出一份小測驗，直接在聊天中作答：試試 `/word-quiz 關於天氣的單字出 5 道題`。兩者在電腦控制台中也能使用。
+* 技能現在可以顯示自己的互動頁面，例如新的「單字閃卡」技能：試試 `/flashcards 關於大海的 8 個單字`。在手機上，點回覆下方卡片中的「開啟」；在電腦控制台中，頁面直接顯示在回覆下方。頁面獨立執行，與應用程式和聊天隔離：不能讀取你的資料，不能連網（技能列出的網站除外，匯入時會顯示），也不能與 AI 服務通訊。自行製作請參閱使用手冊中的「製作自己的技能」。
+* 在 AI 聊天訊息開頭輸入 / 可直接使用技能，例如 `/dictionary-original-viewer cupel`。這對小模型很有幫助，小模型常常不會自行使用技能。
+* 可透過「工具 → 技能 → 匯入技能」從 `.zip` 檔案匯入自己的技能。匯入的技能預設關閉，長按可刪除。技能的說明會傳送給 AI 服務，其腳本在沙盒中執行，無法存取網路和檔案。
+* 電腦控制台的 AI 聊天現在也會在回覆下方顯示技能開啟的詞條。
+
+#### 查詞歷史
+
+* 重新設計了搜尋框為空時顯示的查詞歷史。「查詢複製的文字」顯示複製的文字（開啟剪貼簿擷取時），點一下即可查詢。「最常查詢」顯示最常查的單詞及次數，「最近查詢」列出最近查過的單詞和查詢時間。點「編輯」可逐個刪除或全部清除，點「查看全部」開啟「查詞歷史」，點選的單詞會返回到搜尋框。
+* 重新設計了「查詞歷史」：可按「最近」「最常查」或「A–Z」排序，再點一次目前排序可反向排列。每個單詞顯示上次查詢的時間和次數，並以橫條與最常查的單詞對比。點單詞即可查詢。
+
+#### 單詞本
+
+* 詞典分組現在可以設定「單詞本類別」：在「詞典分組」中點一個分組並選擇類別。在該分組中查詞時新增到單詞本的單詞，預設放入該類別。
+* 「添加到單詞本」無論有多少類別，備註和添加按鈕都始終可見，只有類別部分可以捲動。類別達到 10 個或以上時，可用「搜尋類別」篩選。如果沒有與輸入名稱相同的類別，點「新增「名稱」」即可新增並選取該類別。
+* 一個單詞現在可以屬於多個類別。在「添加到單詞本」中可選一個或多個類別，最先選的是單詞的主類別，按類別排序時使用主類別。在「編輯單詞」的「同時屬於」中可新增或移除其他類別。「單詞本」列表顯示單詞的所有類別，按類別篩選、「朗讀單詞」和「猜單詞遊戲」都會包含該類別下的所有單詞。匯出和匯入會保留其他類別；匯入 `.txt` 檔案時，多個類別用 `;` 分隔（例如 `word|GRE;Travel|note`）。備份也包含這些類別。
+
+#### 其他改進
+
+* 將 Tango 或向AI提問懸浮按鈕拖到螢幕底部的「拖到此處隱藏」即可隱藏。通知欄中現在也可以顯示或隱藏向AI提問懸浮按鈕。
+* 詞條中的線上（網路）圖片現在可以在圖片查看器中開啟。在「設定 → 詞典設定」中開啟「查看線上圖片」。開啟查看器前圖片需要重新下載，載入可能需要一些時間，並會消耗網路流量。對離線詞典，「阻止網路連線」仍然有效。
+
+#### 問題修正
+
+* 修正了向AI提問懸浮按鈕使用 Tango 懸浮按鈕透明度的問題。
+* 修正了旋轉手機時 AI 聊天被清空並重新載入模型的問題。
+
+
 # v2.5.0.1  (2026-12-06)
 
 ### English
