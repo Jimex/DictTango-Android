@@ -1,3 +1,36 @@
+# v2.5.0.3  (2026-12-27)
+
+### Changelog
+
+* Type **#** at the start of an **AI Chat** message to choose a prompt template without leaving the message box, for example `#pol` for "Polish my English". A template with `{INPUT_CONTENT}` appears as a chip above your message, and what you type is filled in when you send. Tap **×** to remove it. **Prompt templates** now works the same way, instead of asking for the text in a dialog. The PC Console doesn't have the **#** list.
+* Fixed images missing from dictionary entries in the **PC Console** when the dictionary links to them with `file://` addresses.
+* Fixed on-device AI models (**LiteRT-LM**) misreading numbers in long messages when running on the GPU, for example reading 1984 as 198. 
+* Fixed `@dictionary`, used with an AI Chat prompt template, sometimes looking up a word from the template instead of the one you typed.
+* Fixed the AI Chat skill list not opening again if you closed it with Back and then replaced the message with **/**.
+
+
+---
+### 更新日志
+
+* 在 AI 聊天消息开头输入 #，可以直接在输入框中选择提示词模板，例如 `#润色`。含有 `{INPUT_CONTENT}` 的模板会显示为消息上方的标签，发送时填入你输入的内容，点 × 可移除。“提示词模板”现在也采用同样的方式，不再弹出对话框要求输入文本。
+* 修复了词典用 `file://` 地址引用图片时，“电脑控制台”的词条中不显示这些图片的问题。
+* 修复了本机 AI 模型（LiteRT-LM）使用 GPU 时在长消息中读错数字的问题，例如把 1984 读成 198。
+* 修复了 AI 聊天的提示词模板与 `@词典` 一起使用时，有时查询的是模板中的单词而不是你输入的单词的问题。
+* 修复了按返回键关闭 AI 聊天的技能列表后，把消息改为 / 时列表不再打开的问题。
+
+
+---
+
+### 繁體
+
+### 更新日誌
+
+* 在 AI 聊天訊息開頭輸入 #，可以直接在輸入框中選擇提示詞範本，例如 `#潤色`。含有 `{INPUT_CONTENT}` 的範本會顯示為訊息上方的標籤，傳送時填入你輸入的內容，點 × 可移除。「提示詞範本」現在也採用同樣的方式，不再彈出對話框要求輸入文字。
+* 修正了詞典用 `file://` 位址引用圖片時，「電腦控制台」的詞條中不顯示這些圖片的問題。
+* 修正了本機 AI 模型（LiteRT-LM）使用 GPU 時在長訊息中讀錯數字的問題，例如把 1984 讀成 198。
+* 修正了 AI 聊天的提示詞範本與 `@詞典` 一起使用時，有時查詢的是範本中的單詞而不是你輸入的單詞的問題。
+* 修正了按返回鍵關閉 AI 聊天的技能列表後，把訊息改為 / 時列表不再開啟的問題。
+
 # v2.5.0.2  (2026-12-08)
 
 ### English
