@@ -1,3 +1,45 @@
+# v2.5.0.4  (2027-01-01)
+
+### English
+
+### Changelog
+
+* **Tap Anywhere** is turned off for now, because many bank and payment apps block it over security concerns. To look up a word in another app, select it and choose **DictTango** in the text selection menu.
+* **Reading Mode** can show the table of contents stored inside an **ODIX** dictionary. Open the **TOC** tab to browse it: the entry you are reading is marked. **Convert to ODIX** now puts the MDX dictionary's contents file into the ODIX file.
+* ODIX dictionaries that store their entries as JSON can now be opened, searched and edited. For these, **Edit Entry** shows the JSON, points out mistakes in it and has a **Preview** of the page.
+* Added **Your Edits** under **More actions** in **Dictionary List**. It lists all your edits of a dictionary, and says why when one isn't shown, for example because the dictionary was updated. Tap an edit to open, copy or delete it.
+* Fixed words that lead to a certain part of another entry: they now open at that part. In MDX dictionaries they showed an empty page.
+* Fixed links to a part of an entry sometimes staying at the top of the entry.
+* Fixed black text on a dark background in the **Visual** editor of **Edit Entry** in dark mode.
+
+
+---
+### 更新日志
+
+* 暂时停用“Tap Anywhere”，因为许多银行和支付应用出于安全考虑会阻止该功能。要在其他应用中查词，请选择单词，然后在文字选择菜单中点击“DictTango”。
+* “阅读模式”可以显示 ODIX 词典文件内的目录。打开“章节”标签页即可浏览，正在阅读的词条会在目录中标出。“转换为 ODIX”现在会把 MDX 词典的目录文件一并写入 ODIX 文件。
+* 支持以 JSON 保存词条的 ODIX 词典，可以查词、搜索和编辑。对于这些词典，“编辑词条”显示 JSON，会指出其中的错误，并可“预览”页面。
+* 在“词典列表”的“更多操作”中新增“我的修改”，列出你对该词典的所有修改；如果某处修改没有显示在词典中（例如词典已更新），会说明原因。点击一处修改，可以打开、复制或删除它。
+* 修复了跳转到其他词条中某个位置的单词：现在会直接打开到该位置。此前在 MDX 词典中会显示空白页面。
+* 修复了点击指向词条中某个位置的链接后，有时仍停留在词条开头的问题。
+* 修复了深色模式下，“编辑词条”的“可视”模式在深色背景上显示黑色文字的问题。
+
+
+---
+
+### 繁體
+
+### 更新日誌
+
+* 暫時停用「Tap Anywhere」，因為許多銀行和支付應用程式出於安全考量會阻擋該功能。要在其他應用程式中查詞，請選取單詞，然後在文字選取選單中點選「DictTango」。
+* 「閱讀模式」可以顯示 ODIX 詞典檔案內的目錄。打開「章節」標籤頁即可瀏覽，正在閱讀的詞條會在目錄中標出。「轉換為 ODIX」現在會把 MDX 詞典的目錄檔案一併寫入 ODIX 檔案。
+* 支援以 JSON 儲存詞條的 ODIX 詞典，可以查詞、搜尋和編輯。對於這些詞典，「編輯詞條」顯示 JSON，會指出其中的錯誤，並可「預覽」頁面。
+* 在「詞典列表」的「更多操作」中新增「我的修改」，列出你對該詞典的所有修改；如果某處修改沒有顯示在詞典中（例如詞典已更新），會說明原因。點按一處修改，可以開啟、複製或刪除它。
+* 修正了跳轉到其他詞條中某個位置的單詞：現在會直接開啟到該位置。此前在 MDX 詞典中會顯示空白頁面。
+* 修正了點按指向詞條中某個位置的連結後，有時仍停留在詞條開頭的問題。
+* 修正了深色模式下，「編輯詞條」的「視覺」模式在深色背景上顯示黑色文字的問題。
+
+
 # v2.5.0.3  (2026-12-27)
 
 ### Changelog
