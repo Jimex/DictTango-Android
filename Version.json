@@ -1,9 +1,9 @@
 {
-  "versionCode": 2503,
-  "versionName": "2.5.0.3",
+  "versionCode": 2504,
+  "versionName": "2.5.0.4",
   "url": "https://github.com/Jimex/DictTango-Android",
-  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.3.apk",
-  "enDesc": "- Type # at the start of an AI Chat message to choose a prompt template\n- Fixed images missing from dictionary entries in the PC Console when linked with file:// addresses\n- Fixed on-device AI models (LiteRT-LM) misreading numbers in long messages on the GPU",
-  "zhcnDesc": "- 在 AI 聊天消息开头输入 # 可选择提示词模板\n- 修复了电脑控制台的词条中不显示以 file:// 地址引用的图片的问题\n- 修复了本机 AI 模型（LiteRT-LM）使用 GPU 时在长消息中读错数字的问题",
-  "zhtwDesc": "- 在 AI 聊天訊息開頭輸入 # 可選擇提示詞範本\n- 修正了電腦控制台的詞條中不顯示以 file:// 位址引用的圖片的問題\n- 修正了本機 AI 模型（LiteRT-LM）使用 GPU 時在長訊息中讀錯數字的問題"
+  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.4.apk",
+  "enDesc": "- Tap Anywhere is turned off for now, because many bank and payment apps block it\n- Reading Mode shows the table of contents inside ODIX dictionaries\n- ODIX dictionaries with entries in JSON can be opened, searched and edited\n- Added Your Edits, a list of all your edits of a dictionary\n- Fixed words and links that lead to a part of an entry",
+  "zhcnDesc": "- 暂时停用 Tap Anywhere，因为许多银行和支付应用会阻止该功能\n- 阅读模式可显示 ODIX 词典文件内的目录\n- 支持以 JSON 保存词条的 ODIX 词典，可查词、搜索和编辑\n- 新增“我的修改”，列出你对词典的所有修改\n- 修复了跳转到词条中某个位置的单词和链接",
+  "zhtwDesc": "- 暫時停用 Tap Anywhere，因為許多銀行和支付應用程式會阻擋該功能\n- 閱讀模式可顯示 ODIX 詞典檔案內的目錄\n- 支援以 JSON 儲存詞條的 ODIX 詞典，可查詞、搜尋和編輯\n- 新增「我的修改」，列出你對詞典的所有修改\n- 修正了跳轉到詞條中某個位置的單詞和連結"
 }
