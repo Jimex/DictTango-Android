@@ -1,9 +1,9 @@
 {
-  "versionCode": 2504,
-  "versionName": "2.5.0.4",
+  "versionCode": 2505,
+  "versionName": "2.5.0.5",
   "url": "https://github.com/Jimex/DictTango-Android",
-  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.4.apk",
-  "enDesc": "- Tap Anywhere is turned off for now, because many bank and payment apps block it\n- Reading Mode shows the table of contents inside ODIX dictionaries\n- ODIX dictionaries with entries in JSON can be opened, searched and edited\n- Added Your Edits, a list of all your edits of a dictionary\n- Fixed words and links that lead to a part of an entry",
-  "zhcnDesc": "- 暂时停用 Tap Anywhere，因为许多银行和支付应用会阻止该功能\n- 阅读模式可显示 ODIX 词典文件内的目录\n- 支持以 JSON 保存词条的 ODIX 词典，可查词、搜索和编辑\n- 新增“我的修改”，列出你对词典的所有修改\n- 修复了跳转到词条中某个位置的单词和链接",
-  "zhtwDesc": "- 暫時停用 Tap Anywhere，因為許多銀行和支付應用程式會阻擋該功能\n- 閱讀模式可顯示 ODIX 詞典檔案內的目錄\n- 支援以 JSON 儲存詞條的 ODIX 詞典，可查詞、搜尋和編輯\n- 新增「我的修改」，列出你對詞典的所有修改\n- 修正了跳轉到詞條中某個位置的單詞和連結"
+  "downloadUrl": "https://github.com/Jimex/DictTango-Android/releases/latest/download/DictTango.v2.5.0.5.apk",
+  "enDesc": "- Fixed ODIX dictionaries missing content, styles or buttons that their author placed before or after the entries of a page",
+  "zhcnDesc": "- 修复了 ODIX 词典中，作者放在页面所有词条之前或之后的内容、样式或按钮功能缺失的问题",
+  "zhtwDesc": "- 修正了 ODIX 詞典中，作者放在頁面所有詞條之前或之後的內容、樣式或按鈕功能缺失的問題"
 }
