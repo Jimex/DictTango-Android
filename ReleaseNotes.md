@@ -1,3 +1,27 @@
+# v2.5.0.5  (2027-01-02)
+
+### English
+
+### Changelog
+
+* Fixed **ODIX** dictionaries leaving out what their author placed before or after all entries of a page. Text, pictures and styles there were missing, and buttons that need a script from there, such as read-aloud buttons, did nothing.
+
+
+---
+### 更新日志
+
+* 修复了 ODIX 词典不显示作者放在页面所有词条之前或之后的内容的问题。此前，其中的文字、图片和样式会缺失，依赖其中脚本的按钮（例如朗读按钮）点击后没有反应。
+
+
+---
+
+### 繁體
+
+### 更新日誌
+
+* 修正了 ODIX 詞典不顯示作者放在頁面所有詞條之前或之後的內容的問題。此前，其中的文字、圖片和樣式會缺失，依賴其中指令碼的按鈕（例如朗讀按鈕）點按後沒有反應。
+
+
 # v2.5.0.4  (2027-01-01)
 
 ### English
